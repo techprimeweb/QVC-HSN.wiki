@@ -1,1 +1,1 @@
-Welcome to the QVC-HSN wiki!
+Welcome to the wiki!
